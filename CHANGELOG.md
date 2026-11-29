@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2] - 2026-11-22
+
+- Secure and automate the PyPI release pipeline.
+
 ## [1.0.1] - 2026-11-22
 
 - Publish the official PyPI distribution as `voipano`.
